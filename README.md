@@ -7,8 +7,6 @@
 | [dxsm-math](skills/dxsm-math/SKILL.md) | 数学一、二、三题目求解、原理讲解与作答纠错 |
 | [dxsm-english](skills/dxsm-english/SKILL.md) | 英语一、二大小作文与英译汉批改、练习评分与复盘 |
 
-由 Agent 直接执行，无需 API Key 或额外依赖。
-
 ## 手动安装
 
 ```bash
